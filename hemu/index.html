@@ -374,7 +374,8 @@ main.wrap{padding:22px 16px 120px}
   "莎莎": "你 1/2 01:20 抵達烏魯木齊，有安排接機。",
   "麗娜": "你 1/2 01:20 抵達，有安排接機。1/7 13:00 搭拼車往北屯站提前離團，1/8 19:35 班機返台。",
   "Jackson": "你 1/2 01:20 抵達，有安排接機。1/7 13:00 搭拼車往北屯站提前離團，1/8 19:35 班機返台。",
-  "蔥": "1/9 早上 05:00 自行叫車往機場。"
+  "蔥": "1/1 桔子酒店的室友是 Iris。1/9 早上 05:00 自行叫車往機場。",
+  "肯尼": "1/1 桔子酒店的室友是駿。"
  },
  "days": [
   {
@@ -761,10 +762,7 @@ main.wrap{padding:22px 16px 120px}
   ]
  ],
  "rooms": [
-  [
-   "申",
-   "Chou"
-  ],
+  ["申", "莎莎"],
   [
    "蔥",
    "肯尼"
@@ -781,10 +779,7 @@ main.wrap{padding:22px 16px 120px}
    "姐夫",
    "庭緯"
   ],
-  [
-   "靜靜",
-   "莎莎"
-  ],
+  ["靜靜", "Chou"],
   [
    "麗娜",
    "Jackson"
@@ -1288,7 +1283,7 @@ main.wrap{padding:22px 16px 120px}
     root.appendChild(h('div', {'class': 'glass'}, hl));
 
     root.appendChild(h('h2', {'class': 'sec-title', text: '室友'}));
-    var box = h('div', {'class': 'glass'}, h('p', {'class': 'note', text: '全程室友相同，房型依各飯店安排。'}));
+    var box = h('div', {'class': 'glass'}, h('p', {'class': 'note', text: '室友組合如下，房型依各飯店安排。'}));
     var g = h('div', {'class': 'grid2'});
     TRIP.rooms.forEach(function(r){
       g.appendChild(h('div', {'class': 'room' + (me && r.indexOf(me) >= 0 ? ' mine' : '')}, h('div', {'class': 'p', text: r.join('、')})));
